@@ -12,7 +12,7 @@ permissions:
 jobs:
   macos:
     name: macOS (Apple Silicon + Intel)
-    runs-on: runs-on: macos-latest
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v5
 
